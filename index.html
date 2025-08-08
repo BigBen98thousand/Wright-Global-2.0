@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wright Global Integrated Services - Welding Experts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #1a3a63;
+            --secondary: #c8102e;
+            --accent: #ffb81c;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: black;
+            color: white;
+            padding: 1rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+             
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            color: var(--secondary);
+            font-size: 2rem;
+            margin-right: 10px;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        /* Navigation */
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+        }
+
+        nav ul li a:hover, 
+        nav ul li a.active {
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.8rem;
+        }
+
+        /* Page Content */
+        .page {
+            display: none;
+            min-height: 100vh;
+            padding: 6rem 2rem 2rem;
+            background-image: url(neat1.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Home Page Styles */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('neat2.png');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 3rem;
+        }
+
+
+
+#whatsapp-button {
+        position: fixed;
+        bottom: 20px; /* Distance from bottom */
+        right: 20px;  /* Distance from right */
+        width: 60px;
+        height: 60px;
+        background-color: #25D366;
+        border-radius: 50%;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        transition: transform 0.3s ease;
+    }
+
+    #whatsapp-button:hover {
+        transform: scale(1.1);
+    }
+
+    #whatsapp-button img {
+        width: 35px;
+        height: 35px;
+    }
+
+
+
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #992c3c;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-content {
+            padding: 1.5rem;
+        }
+
+        .service-content h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .service-content p {
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Contact Page Styles */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-info h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-detail i {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            min-width: 30px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-form h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+ 
+        .form-group textarea {
+            height: 150px;
+        }
+
+        /* Booking Page Styles */
+        .booking-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 2rem;
+            
+        }
+
+        .booking-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .booking-info h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .booking-steps {
+            margin-bottom: 2rem;
+        }
+
+        .step {
+            display: flex;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-number {
+            background-color: var(--secondary);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .booking-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .booking-form h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: black;
+            color: white;
+            padding: 3rem 2rem;
+            border:0.5px rgb(126, 125, 125) solid ;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-col h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--secondary);
+        }
+
+        .footer-col p {
+            margin-bottom: 1rem;
+            color: #ddd;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-col ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--secondary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ddd;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+
+            nav ul {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: black;
+                flex-direction: column;
+                align-items: center;
+                padding: 1rem 0;
+                transform: translateY(-150%);
+                transition: transform 0.3s ease-in-out;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            }
+
+            nav ul.active {
+                transform: translateY(0);
+            }
+
+            nav ul li {
+                margin: 0.8rem 0;
+            }
+
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .header-container {
+                padding: 0.5rem 1rem;
+            }
+
+            .logo h1 {
+                font-size: 1.5rem;
+            }
+
+            .hero {
+                height: 70vh;
+            }
+
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            .page {
+                padding: 5rem 1rem 2rem;
+            }
+        }
+
+        /* Home Page Content Styles */
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+        }
+
+        .introduction {
+            background-color: #ffffff;
+            padding: 50px 0;
+            color: black;
+        }
+
+        .intro-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .intro-text {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .intro-text h2 {
+            font-size: 40px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .intro-text p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .intro-icon {
+            flex: 1;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        .services-section {
+            background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('neat3.jpg');
+            background-size: cover;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .services-section h2 {
+            font-size: 40px;
+            color:var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .services-subtitle {
+            font-size: 18px;
+            margin-bottom: 50px;
+        }
+
+        .service-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .service-card-home {
+            background-color: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+            flex: 1 1 300px;
+            max-width: 350px;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card-home:hover {
+            transform: translateY(-5px);
+            background-color: rgba(255,255,255,0.15);
+        }
+
+        .service-card-home img {
+            width: 60px;
+            margin-bottom: 20px;
+            filter: invert(75%) sepia(99%) saturate(1334%) hue-rotate(352deg) brightness(102%) contrast(101%);
+        }
+
+        .service-card-home h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .projects-section {
+            background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('neat1.jpg');
+            background-size: cover;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+            padding: 100px 0;
+            margin-top: 30px;
+        }
+
+        .projects-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .projects-section h2 {
+            color: var(--secondary);
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 40px;
+        }
+
+        .project-block {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 80px;
+            flex-wrap: wrap;
+        }
+
+        .project-block.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .project-text {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+
+        .project-text h3 {
+            font-size: 24px;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .project-text p {
+            font-size: 16px;
+            color: white;
+            line-height: 1.7;
+        }
+
+        .project-image {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .project-image img {
+            width: 330px; ;
+            border-radius: 5px;
+            box-shadow: 2px 5px 10px black;
+        }
+
+        .why-choose-us {
+            background-color: black;
+            padding: 100px 0;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .why-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .why-choose-us h2 {
+            font-size: 40px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .why-subtitle {
+            font-size: 18px;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        .why-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .why-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            flex: 1 1 250px;
+            max-width: 280px;
+            transition: transform 0.3s ease;
+        }
+
+        .why-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .why-card img {
+            width: 60px;
+            margin-bottom: 20px;
+        }
+
+        .why-card h3 {
+            font-size: 20px;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+        }
+
+        .why-card p {
+            color: black;
+            font-size: 15px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            .intro-container, 
+            .project-block, 
+            .project-block.reverse {
+                flex-direction: column;
+                text-align: center;
+            }
+            .project-text {
+                text-align: center;
+            }
+        }
+        
+        /* About Page Styles */
+        .about-section {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .about-section h2 {
+            color: var(--secondary);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        
+        .about-section p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+        
+        .about-highlight {
+            background-color: #f8f9fa;
+            border-left: 4px solid var(--secondary);
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .mission-vision {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 2rem 0rem;
+        }
+        
+        .mission, .vision {
+            flex: 1;
+            width: 300px;
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .mission h3, .vision h3 {
+            color: var(--secondary);
+            margin-bottom: 2rem;
+            font-size: 1.8rem;
+        }
+        
+        .address-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .address-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid var(--secondary);
+        }
+        
+        .address-card h4 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .address-card p {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+        
+        /* Gallery Page Styles */
+        .gallery-section {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .gallery-header h2 {
+            color: var(--secondary);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .gallery-header p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #555;
+        }
+        
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .filter-btn {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--secondary);
+            color: white;
+            border-color: var(--secondary);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 250px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        .gallery-overlay h3 {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            overflow: auto;
+            padding: 2rem;
+        }
+        
+        .modal-content {
+            position: relative;
+            max-width: 900px;
+            margin: 2rem auto;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .modal-image {
+            width: 100%;
+            max-height: 70vh;
+            object-fit: cover;
+        }
+        
+        .modal-info {
+            padding: 1.5rem;
+        }
+        
+        .modal-info h3 {
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .modal-info p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            color: white;
+            background: var(--secondary);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 10;
+        }
+        
+        .modal-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 1rem;
+        }
+        
+        .modal-nav-btn {
+            background: var(--secondary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            opacity: 0.7;
+            transition: opacity 0.3s;
+        }
+        
+        .modal-nav-btn:hover {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-wrench"></i>
+                <h1>Wright <span>Global</span></h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-page="about">About Us</a></li>
+                    <li><a href="#gallery" class="nav-link" data-page="gallery">Projects Gallery</a></li>
+                    <li><a href="#contact" class="nav-link" data-page="contact">Contact Us</a></li>
+                    <li><a href="#book" class="nav-link" data-page="book">Book Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h2>Precision Welding, Built to Last</h2>
+                <p>
+                    Wright Global Integrated Services provides expert welding and metal fabrication services for 
+                    industrial, commercial, and residential projects.
+                </p>
+                <div class="buttons">
+                    <a href="#book" class="btn nav-link" data-page="book">Get a Quote</a>
+                    <a href="#gallery" class="btn nav-link" data-page="gallery">View Projects</a>
+                </div>
+            </div>
+        </div>
+        
+                <a href="https://wa.me/2348089755444" target="_blank" id="whatsapp-button">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+                </a>            
+
+        <section class="introduction">
+            <div class="container intro-container">
+                <div class="intro-text">
+                    <h2>Who We Are</h2>
+                    <p>
+                        At <strong>Wright Global Integrated Services</strong>, we specialize in high-precision welding and metal fabrication services that meet the highest industry standards. Whether it’s structural steelwork, custom metal parts, or industrial repairs, our team delivers with unmatched craftsmanship, safety, and reliability.
+                    </p>
+                    <p>
+                        Our workshop is powered by certified professionals, advanced equipment, and a passion for building things that last.
+                    </p>
+                </div>
+                <div class="intro-icon">
+                    <i class="fas fa-industry" style="font-size: 120px; color: var(--secondary);"></i>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section">
+            <div class="container services-container">
+                <h2>Our Services</h2>
+                <p class="services-subtitle">
+                    At Wright Global Integrated Services, we deliver a range of expert welding and metal fabrication services for various industries.
+                </p>
+
+                <div class="service-grid">
+                    <div class="service-card-home">
+                        <i class="fas fa-building" style="font-size: 60px;"></i>
+                        <h3>Structural Welding</h3>
+                        <p>Reliable welding for buildings, frameworks, and heavy infrastructure projects.</p>
+                    </div>
+
+                    <div class="service-card-home">
+                        <i class="fas fa-tools" style="font-size: 60px;"></i>
+                        <h3>Custom Fabrication</h3>
+                        <p>Custom-built metal parts and components for commercial and industrial use.</p>
+                    </div>
+
+                    <div class="service-card-home">
+                        <i class="fas fa-hard-hat" style="font-size: 60px;"></i>
+                        <h3>On-site Repairs</h3>
+                        <p>Mobile welding team for urgent repairs and maintenance at your location.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <div class="container projects-container">
+                <h2>Our Projects</h2>
+                <p class="services-subtitle" style="color: white; text-align: center;">
+                    We let our work speak for itself. Here’s a glimpse of some major projects completed by Wright Global Integrated Services.
+                </p>
+                
+                <div class="project-block">
+                    <div class="project-text">
+                        <h3>Factory Pipe Installation</h3>
+                        <p>
+                            Our team executed a full-scale industrial piping installation for a high-pressure processing plant. The work involved precision welding of stainless steel pipelines across various temperature-sensitive zones, ensuring leak-proof joints and corrosion resistance.
+                        </p>
+                    </div>
+                    <div class="project-image">
+                        <img src="neat3.jpg" alt="Factory Pipe Installation" />
+                    </div>
+                </div>
+
+                <div class="project-block reverse">
+                    <div class="project-text">
+                        <h3>Structural Steel Frame</h3>
+                        <p>
+                            Wright Global was contracted to fabricate and erect a structural steel frame for a large commercial warehouse. The frame required custom beam fabrication, high-tensile joint welding, and installation at height with strict safety compliance.
+                        </p>
+                    </div>
+                    <div class="project-image">
+                        <img src="neat5.jpg" alt="Structural Steel Frame" />
+                    </div>
+                </div>
+
+                <div class="project-block">
+                    <div class="project-text">
+                        <h3>Custom Gate Fabrication</h3>
+                        <p>
+                            This project focused on blending security with aesthetics. We designed and built a custom heavy-duty gate system for a private estate, featuring ornamental patterns and powder-coated steel finishes.
+                        </p>
+                    </div>
+                    <div class="project-image">
+                        <img src="neat4.jpg" alt="Custom Gate Fabrication" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us">
+            <div class="container why-container">
+                <h2>Why Choose Wright Global?</h2>
+                <p class="why-subtitle">
+                    We’re not just welders — we’re partners in your projects. Here’s why clients trust us.
+                </p>
+
+                <div class="why-grid">
+                    <div class="why-card">
+                        <i class="fas fa-certificate" style="font-size: 60px; color: var(--secondary);"></i>
+                        <h3>Skilled Professionals</h3>
+                        <p>Our certified welders bring years of experience to every job site.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <i class="fas fa-clock" style="font-size: 60px; color: var(--secondary);"></i>
+                        <h3>Timely Delivery</h3>
+                        <p>We work with deadlines and ensure timely completion without compromise.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <i class="fas fa-shield-alt" style="font-size: 60px; color: var(--secondary);"></i>
+                        <h3>Safety First</h3>
+                        <p>We adhere to the highest safety standards in every welding and fabrication job.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <i class="fas fa-truck" style="font-size: 60px; color: var(--secondary);"></i>
+                        <h3>Mobile Service</h3>
+                        <p>Can’t come to us? Our mobile team brings the welding to your site.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <div class="container">
+            <div class="about-section">
+                <h2>About Wright Global Integrated Services</h2>
+                
+                <p>Since 2012, WrightGlobal Ideas Integrated Services has been a trusted provider of metal and steel fabrication, building construction, carport construction, and general contracting. Under the leadership of Deacon Wright Victor, the company has delivered a solid portfolio of projects that are both cost-effective and structurally sound—aligning with global best practices in today’s construction and fabrication industry.</p>
+                
+                <p>Whether you need design services, engineering, custom fabrication, installation, or on-site welding, WrightGlobal has the resources and experience to bring your ideas to life. Our team of experts specializes in transforming your imagination into reality through customized solutions in metal, steel, aluminum, and wrought iron fabrication.</p>
+                
+                <div class="about-highlight">
+                    <p>Over the years, WrightGlobal has successfully executed a wide range of fabrication projects, including upgrades and modifications to existing products. These range from sanitary stainless steel components to structural steel modifications. We offer professional services using steel, stainless steel, aluminum, and copper, and we can match or create any finish required.</p>
+                </div>
+                
+                <a href="https://wa.me/2348089755444" target="_blank" id="whatsapp-button">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+                </a>            
+
+                <h3>Our Product & Service Offerings</h3>
+                
+                <div class="services-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">Wrought Iron Work</h4>
+                        <p>Custom gates, railings, and decorative elements</p>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">Custom Metal Fabrication</h4>
+                        <p>Tailored solutions for industrial and commercial needs</p>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">Stainless Steel Handrails</h4>
+                        <p>Durable and stylish solutions for all property types</p>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">Glass & Aluminum Rails</h4>
+                        <p>Modern railing systems combining strength and elegance</p>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">Carport Construction</h4>
+                        <p>Durable and weather-resistant vehicle protection</p>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">Property Development</h4>
+                        <p>Comprehensive development solutions from concept to completion</p>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">General Contracting</h4>
+                        <p>End-to-end project management for construction projects</p>
+                    </div>
+                </div>
+                
+                <div class="mission-vision">
+                    <div class="mission">
+                        <h3>Our Mission</h3>
+                        <p>To provide innovative, high-quality, and durable metal and construction solutions that meet international standards, ensuring customer satisfaction and long-term value.</p>
+                    </div>
+                    
+                    <div class="vision">
+                        <h3>Our Vision</h3>
+                        <p>To become a leading force in the metal fabrication and construction industry in Nigeria and beyond, recognized for excellence, integrity, and innovative craftsmanship.</p>
+                    </div>
+                </div>
+                
+                <h3>Contact Information</h3>
+                
+                <div class="address-cards">
+                    <div class="address-card">
+                        <h4>Office Address</h4>
+                        <p><i class="fas fa-map-marker-alt" style="color: var(--secondary); margin-right: 10px;"></i> Airport Road, Beside DVD Filling Station, Off Coca Pharmacy, Benin City.</p>
+                    </div>
+                    
+                    <div class="address-card">
+                        <h4>Workshop Address</h4>
+                        <p><i class="fas fa-tools" style="color: var(--secondary); margin-right: 10px;"></i> Arougba by Guowin Road, Benin City, Edo State.</p>
+                    </div>
+                    
+                    <div class="address-card">
+                        <h4>Showroom Address</h4>
+                        <p><i class="fas fa-store" style="color: var(--secondary); margin-right: 10px;"></i> Estate Gate (Buffer Zone), Off Airport Road, Benin City.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Page -->
+    <section id="gallery" class="page">
+        <div class="container">
+            <div class="gallery-section">
+                <div class="gallery-header">
+                    <h2>Our Project Gallery</h2>
+                    <p>Explore our portfolio of completed projects showcasing our expertise in welding, metal fabrication, and construction services.</p>
+                </div>
+                
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="structural">Structural Welding</button>
+                    <button class="filter-btn" data-filter="fabrication">Custom Fabrication</button>
+                    <button class="filter-btn" data-filter="gates">Gates & Railings</button>
+                    <button class="filter-btn" data-filter="construction">Construction</button>
+                </div>
+                <a href="https://wa.me/2348089755444" target="_blank" id="whatsapp-button">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+                </a>            
+
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="structural">
+                        <img src="neat3.jpg" alt="Industrial Structure">
+                        <div class="gallery-overlay">
+                            <h3>Industrial Structure</h3>
+                            <p>Steel framework for manufacturing facility</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="gates">
+                        <img src="neat4.jpg" alt="Custom Wrought Iron Gate">
+                        <div class="gallery-overlay">
+                            <h3>Custom Wrought Iron Gate</h3>
+                            <p>Ornamental design with security features</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="fabrication">
+                        <img src="neat5.jpg" alt="Stainless Steel Components">
+                        <div class="gallery-overlay">
+                            <h3>Stainless Steel Components</h3>
+                            <p>Precision fabrication for industrial use</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="fabrication">
+                        <img src="d4.jpg" alt="">
+                        <div class="gallery-overlay">
+                            <h3>Car Shelter</h3>
+                            <p>Steel structure for car park</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="gates">
+                        <img src="d5.jpg" alt="">
+                        <div class="gallery-overlay">
+                            <h3>Railing Construction</h3>
+                            <p>Structural welding for staircase</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="gates">
+                        <img src="d6.jpg" alt="Glass & Aluminum Railing">
+                        <div class="gallery-overlay">
+                            <h3>Glass & Aluminum Railing</h3>
+                            <p>Modern balcony railing system</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="gates">
+                        <img src="d7.jpg" alt="gate">
+                        <div class="gallery-overlay">
+                            <h3>Modern Silver Gate</h3>
+                            <p>Modern gate Fabrication</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-category="construction">
+                        <img src="d3.jpg" alt="Carport Construction">
+                        <div class="gallery-overlay">
+                            <h3>Carport Construction</h3>
+                            <p>Durable steel carport for residential property</p>
+                        </div>
+                    </div>
+
+
+
+
+                    <div class="gallery-item" data-category="gates">
+                        <img src="d10.jpg" alt="">
+                        <div class="gallery-overlay">
+                            <h3>Staircase Railing</h3>
+                            <p>Steel railing for residence</p>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="gallery-item" data-category="fabrication">
+                        <img src="d11.jpg" alt="">
+                        <div class="gallery-overlay">
+                            <h3>Glass & Aluminum Structure</h3>
+                            <p>Glass & aluminum framework for an office</p>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="gallery-item" data-category="structural">
+                        <img src="d8.jpg" alt="Industrial Structure">
+                        <div class="gallery-overlay">
+                            <h3>Water Tank Structure</h3>
+                            <p>Support structure for Borehole tank</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="gallery-item" data-category="gates">
+                        <img src="d2.jpg" alt="">
+                        <div class="gallery-overlay">
+                            <h3>Steel Gate</h3>
+                            <p>Steel fabricated gate</p>
+                        </div>
+                    </div>
+
+                    
+                    
+                
+                
+                
+                    
+                
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <div class="close-modal" id="closeModal">&times;</div>
+        <div class="modal-content">
+            <img class="modal-image" id="modalImage" src="" alt="">
+            <div class="modal-info">
+                <h3 id="modalTitle">Project Title</h3>
+                <p id="modalDescription">Project description goes here...</p>
+            </div>
+        </div>
+        <div class="modal-nav">
+            <div class="modal-nav-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></div>
+            <div class="modal-nav-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></div>
+        </div>
+    </div>
+
+    <!-- Contact Page -->
+    <section id="contact" class="page">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 1rem; color: var(--secondary);">Contact Us</h2>
+            <p style="text-align: center; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; color: white;  ">
+                Have questions or need a quote? Reach out to our team of welding experts. We're ready to assist with your project needs.
+            </p>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Office Address</h4>
+                            <p>Airport Road, Beside DVD Filling Station, Off Coca Pharmacy, Benin City.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-tools"></i>
+                        <div>
+                            <h4>Workshop Address</h4>
+                            <p>Arougba by Guowin Road, Benin City, Edo State.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+234 9155 4619 55</p><p>+234 8033 7549 88</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>wrightglobal024@gmail.com<br>support@wrightglobal.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Monday-Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 2:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <a href="https://wa.me/2348089755444" target="_blank" id="whatsapp-button">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+                </a>            
+
+
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Page -->
+    <section id="book" class="page">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 1rem; color: var(--secondary);">Book Our Services</h2>
+            <p style="text-align: center; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; color:white;  ">
+                Schedule a consultation or book our welding services. Our team will contact you to discuss your project requirements.
+            </p>
+
+            <div class="booking-container">
+                <div class="booking-info">
+                    <h3>Our Booking Process</h3>
+                    
+                    <div class="booking-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div>
+                                <h4>Consultation</h4>
+                                <p>We discuss your project requirements, materials, and timeline.</p>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div>
+                                <h4>Estimation</h4>
+                                <p>We provide a detailed quote with project specifications and cost.</p>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div>
+                                <h4>Scheduling</h4>
+                                <p>We schedule your project at a time convenient for you.</p>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div>
+                                <h4>Execution</h4>
+                                <p>Our certified welders complete your project to the highest standards.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <h4>Need Immediate Assistance?</h4>
+                            <p>Call our booking hotline: +234 9155 4619 55<br>Available 24/7 for emergency welding services</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/2348089755444" target="_blank" id="whatsapp-button">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+                </a>            
+
+
+                <div class="booking-form">
+                    <h3>Request a Quote</h3>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="bname">Full Name</label>
+                            <input type="text" id="bname" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bemail">Email Address</label>
+                            <input type="email" id="bemail" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bphone">Phone Number</label>
+                            <input type="tel" id="bphone" placeholder="Your Phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" required>
+                                <option value="">Select a Service</option>
+                                <option value="industrial">Industrial Welding</option>
+                                <option value="structural">Structural Welding</option>
+                                <option value="fabrication">Custom Fabrication</option>
+                                <option value="repair">Welding Repair</option>
+                                <option value="other">Other Service</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bmessage">Project Details</label>
+                            <textarea id="bmessage" placeholder="Describe your project requirements" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Request Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Wright Global Integrated Services</h4>
+                <p>Providing premium welding and metal fabrication services since 2012. Our certified professionals deliver quality and precision on every project.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="#">Industrial Welding</a></li>
+                    <li><a href="#">Structural Welding</a></li>
+                    <li><a href="#">Custom Fabrication</a></li>
+                    <li><a href="#">Pipeline Welding</a></li>
+                    <li><a href="#">Maintenance & Repair</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home" class="nav-link" data-page="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-page="about">About Us</a></li>
+                    <li><a href="#gallery" class="nav-link" data-page="gallery">Projects Gallery</a></li>
+                    <li><a href="#contact" class="nav-link" data-page="contact">Contact Us</a></li>
+                    <li><a href="#book" class="nav-link" data-page="book">Book Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email Address" required>
+                    </div>
+                    <button type="submit" class="btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 Wright Global Integrated Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page');
+            
+            // Toggle mobile menu
+            hamburger.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+            });
+            
+            // Switch pages
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Get target page
+                    const targetPage = this.getAttribute('data-page');
+                    
+                    // Hide all pages
+                    pages.forEach(page => {
+                        page.classList.remove('active');
+                    });
+                    
+                    // Show target page
+                    document.getElementById(targetPage).classList.add('active');
+                    
+                    // Update active link
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                    
+                    // Close mobile menu
+                    navMenu.classList.remove('active');
+                    
+                    // Scroll to top of page
+                    window.scrollTo(0, 0);
+                });
+            });
+            
+            // Form submission handlers
+            document.getElementById('contactForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! We will contact you soon.');
+                this.reset();
+            });
+            
+            document.getElementById('bookingForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your booking request! We will contact you to confirm details.');
+                this.reset();
+            });
+            
+            // Gallery functionality
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Modal functionality
+            const modal = document.getElementById('galleryModal');
+            const modalImage = document.getElementById('modalImage');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalDescription = document.getElementById('modalDescription');
+            const closeModal = document.getElementById('closeModal');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            
+            let currentIndex = 0;
+            const galleryImages = Array.from(document.querySelectorAll('.gallery-item'));
+            
+            galleryItems.forEach((item, index) => {
+                item.addEventListener('click', function() {
+                    const imgSrc = this.querySelector('img').src;
+                    const title = this.querySelector('h3').textContent;
+                    const description = this.querySelector('p').textContent;
+                    
+                    modalImage.src = imgSrc;
+                    modalTitle.textContent = title;
+                    modalDescription.textContent = description;
+                    modal.style.display = 'block';
+                    
+                    currentIndex = index;
+                });
+            });
+            
+            closeModal.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            window.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+            
+            prevBtn.addEventListener('click', function() {
+                currentIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+                updateModalContent();
+            });
+            
+            nextBtn.addEventListener('click', function() {
+                currentIndex = (currentIndex + 1) % galleryImages.length;
+                updateModalContent();
+            });
+            
+            function updateModalContent() {
+                const item = galleryImages[currentIndex];
+                const imgSrc = item.querySelector('img').src;
+                const title = item.querySelector('h3').textContent;
+                const description = item.querySelector('p').textContent;
+                
+                modalImage.src = imgSrc;
+                modalTitle.textContent = title;
+                modalDescription.textContent = description;
+            }
+            
+            // Set home page as active on initial load
+            document.getElementById('home').classList.add('active');
+            document.querySelector('[data-page="home"]').classList.add('active');
+        });
+    </script>
+</body>
+</html>
